@@ -6,10 +6,10 @@ log-level: info
 proxies:
 - name: 🇮🇪 IE 01 - xiaohe
   type: ss
-  server: 52.208.127.116
+  server: 52.236.66.41
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  cipher: chacha20-ietf-poly1305
+  password: 6bfIEo8ZyJycDRxH
   udp: true
 proxy-groups:
 - name: PROXIES
